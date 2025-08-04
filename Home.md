@@ -1,10 +1,8 @@
-# Welcome
-
 This repository contains my personal Arch Linux dotfiles. The setup is focused on simple, keyboard-driven workflow. I have tried to keep each configuration file as close to original structure as possible, so it would be easier to make your desired changes if needed.
 
 Below is a list of the core applications included in this setup. You'll find usage instructions and screenshots in the relevant wiki pages.
 
-## Core Applications
+# Core Applications
 
 | Function              | Application               | Project Link |
 |-----------------------|----------------------------|--------------|
