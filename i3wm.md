@@ -1,12 +1,10 @@
-# i3wm
-
 This setup uses [i3](https://i3wm.org) for efficient workspace navigation. Most keybindings left default to make it easier to get used to, with a few rofi menu addition.
 
 Most customizations are bound to the **Mod** key, which is set to `Mod4` (usually the Super/Windows key).
 
 ---
 
-## Keybindings
+# Keybindings
 
 | Key Combination            | Action                                   |
 |----------------------------|------------------------------------------|
@@ -46,7 +44,7 @@ Most customizations are bound to the **Mod** key, which is set to `Mod4` (usuall
 | `$mod+Shift+e`             | Exit i3 (confirmation dialog)           |
 | `$mod+r`                   | Enter resize mode                       |
 
-### Resize Mode
+## Resize Mode
 
 Once in resize mode (`$mod+r`), use these keys to resize the focused window:
 
@@ -62,7 +60,7 @@ Once in resize mode (`$mod+r`), use these keys to resize the focused window:
 
 This configuration also includes wallpaper restore via `nitrogen`, custom keyboard repeat rate and custom screen setup with `xrandr`.See other wiki pages for more on how those menus work.
 
-## Screen resolution/configuration
+# Screen resolution/configuration
 
 Screen resolution set via `~/.screenlayout/display_setup.sh`. If resolution does not set automatically after the setup, or your monitor has different resolution than `1920x1080`, please use `ARandR` utilty and overwrite the `display_setup.sh` with your own configuration. i3wm will start to use that configuration on startup.
 
