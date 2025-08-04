@@ -1,12 +1,10 @@
-# Rofi
-
 This setup uses [Rofi](https://github.com/davatorium/rofi) as a unified interface for several tasks: launching apps, switching windows, controlling system power, adjusting redshift, managing Bluetooth/WiFi, using a calculator, and switching keyboard layouts.
 
 Rofi is launched with different modes through keybindings. Screenshots are provided below for each.
 
 ---
 
-## Application Launcher
+# Application Launcher
 
 - **Keybinding**: `$mod+d`
 - **Description**: Opens a launcher for installed desktop applications.
@@ -21,7 +19,7 @@ Custom `hide_desktop.sh` script inside `~/.config/i3` makes it possible to toggl
 
 ---
 
-## Window Switcher
+# Window Switcher
 
 - **Keybinding**: `$mod+w`
 - **Description**: Lists currently open windows to switch between them.
@@ -30,7 +28,7 @@ Custom `hide_desktop.sh` script inside `~/.config/i3` makes it possible to toggl
 
 ---
 
-## Power Menu
+# Power Menu
 
 - **Keybinding**: `$mod+p`
 - **Description**: Shutdown, reboot, suspend, and logout options.
@@ -40,7 +38,7 @@ Custom `hide_desktop.sh` script inside `~/.config/i3` makes it possible to toggl
 
 ---
 
-## Redshift Toggle
+# Redshift Toggle
 
 - **Keybinding**: `$mod+m`
 - **Description**: Toggles redshift (blue light filter) on or off.
@@ -50,7 +48,7 @@ Custom `hide_desktop.sh` script inside `~/.config/i3` makes it possible to toggl
 
 ---
 
-## Calculator
+# Calculator
 
 - **Keybinding**: `$mod+c`
 - **Description**: Perform quick calculations
@@ -59,7 +57,7 @@ Custom `hide_desktop.sh` script inside `~/.config/i3` makes it possible to toggl
 
 ---
 
-## Network menu
+# Network menu
 
 - **Keybinding**: `$mod+n`
 - **Description**: Show and connect to networks
@@ -68,7 +66,7 @@ Custom `hide_desktop.sh` script inside `~/.config/i3` makes it possible to toggl
 
 ---
 
-## Bluetooth menu
+# Bluetooth menu
 
 - **Keybinding**: `$mod+n`
 - **Description**: Show and connect to bluetooth devices
@@ -78,7 +76,7 @@ Custom `hide_desktop.sh` script inside `~/.config/i3` makes it possible to toggl
 
 ---
 
-## Language switcher
+# Language switcher
 
 - **Keybinding**: `$mod+l`
 - **Description**: Switch keyboard layouts quickly
