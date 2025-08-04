@@ -1,10 +1,8 @@
-# Zsh
-
 This configuration uses [Zsh](https://www.zsh.org) with [Oh My Zsh](https://ohmyz.sh) and several plugins to enhance usability in `~/.zshrc`. The theme is [Powerlevel10k](https://github.com/romkatv/powerlevel10k).
 
 ---
 
-## Features
+# Features
 
 - **Theme**: `powerlevel10k` with prompt configuration in `~/.p10k.zsh`
 - **Plugin manager**: Oh My Zsh
@@ -17,7 +15,7 @@ This configuration uses [Zsh](https://www.zsh.org) with [Oh My Zsh](https://ohmy
 
 ---
 
-## Plugins
+# Plugins
 
 The following plugins are enabled:
 
@@ -29,7 +27,7 @@ The following plugins are enabled:
 
 ---
 
-## Aliases
+# Aliases
 
 | Alias  | Expands To                       |
 |--------|----------------------------------|
@@ -42,7 +40,7 @@ The following plugins are enabled:
 
 ---
 
-## Tools Integrated
+# Tools Integrated
 
 | Tool       | Description                                             |
 |------------|---------------------------------------------------------|
