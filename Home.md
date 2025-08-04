@@ -21,3 +21,4 @@ Below is a list of the core applications included in this setup. You'll find usa
 | Bluetooth Menu        | bzmenu                     | [github.com/x70b1/bzmenu](https://github.com/e-tho/bzmenu) |
 | WiFi Menu             | iwmenu                     | [github.com/x70b1/iwmenu](https://github.com/e-tho/iwmenu) |
 | Video Player          | vlc                        | [videolan.org/vlc](https://www.videolan.org/vlc/) |
+| Font                  | firacode                   | [github.com/tonsky/FiraCode](https://github.com/tonsky/FiraCode) |
