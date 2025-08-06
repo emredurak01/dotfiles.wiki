@@ -39,10 +39,4 @@ Once Neovim is installed and launched, the environment is ready for coding. To i
 
 # For More Customization
 
-Refer to the official [NvChad documentation](https://nvchad.com/docs) for detailed instructions on:
-
-- Adding custom plugins
-- Modifying keybindings
-- Overriding default configuration
-- Theme customization
-- Lua-based user configurations
+Refer to the official [NvChad documentation](https://nvchad.com/docs/config/walkthrough) for detailed info.
